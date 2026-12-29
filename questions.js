@@ -15,198 +15,198 @@ const QUESTIONS = [
     id: 1,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "REST Callouts",
-    scenario: "Your Salesforce application needs to retrieve customer details from an external REST API whenever a user clicks a button.",
-    question: "How would you implement this integration using Apex REST callouts? Explain the steps involved in sending the request and processing the response.",
+    category: "Salesforce Security — OWD",
+    scenario: "A company wants Account records to be private so that users can access only the records they own or records shared with them.",
+    question: "How would you configure Organization-Wide Defaults (OWD) to achieve this? How does OWD affect record-level access?",
     placeholder: "Enter your answer..."
   },
   {
     id: 2,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Named Credentials and OAuth 2.0",
-    scenario: "Your organization needs to connect Salesforce with an external application that requires OAuth 2.0 authentication. The API endpoint and authentication details should not be hardcoded in Apex.",
-    question: "How would you configure Named Credentials and OAuth 2.0 to establish a secure connection? What is the role of a Connected App in this integration?",
+    category: "Role Hierarchy",
+    scenario: "A sales manager needs to automatically access the records owned by sales representatives who report to them.",
+    question: "How does the Role Hierarchy provide record-level access in Salesforce? Does it grant object permissions?",
     placeholder: "Enter your answer..."
   },
   {
     id: 3,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Apex Web Services",
-    scenario: "An external application wants to send customer information into Salesforce by invoking an Apex method through a REST endpoint.",
-    question: "How would you expose an Apex class as a REST web service? Which annotations and HTTP methods would you use?",
+    category: "Permission Sets",
+    scenario: "A user has a standard profile but temporarily needs permission to create and edit a custom object without changing their profile.",
+    question: "How can a Permission Set be used to provide the required access? What is the advantage of using Permission Sets?",
     placeholder: "Enter your answer..."
   },
   {
     id: 4,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "LWC Fundamentals",
-    scenario: "You are assigned to develop an LWC component using Visual Studio Code. The component should retrieve and display Account information.",
-    question: "Explain the steps required to set up Salesforce CLI, connect a Salesforce org, create an LWC component, and deploy it to the org.",
+    category: "Master-Detail Relationship",
+    scenario: "A company has College and Student objects. Every Student must belong to one College, and the Student record should inherit security and ownership from the College.",
+    question: "Which relationship should be created between College and Student? Explain how a Master-Detail relationship affects ownership, security, and record deletion.",
     placeholder: "Enter your answer..."
   },
   {
     id: 5,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "JavaScript Basics",
-    scenario: "You have an LWC component that accepts an employee name and salary from the user. You need to store these values and perform calculations using JavaScript.",
-    question: "How would you declare variables, handle user input, define functions, and perform calculations in the LWC JavaScript file?",
+    category: "Roll-Up Summary",
+    scenario: "An Account should automatically display the total Amount of all related Opportunities whenever an Opportunity is created, updated, or deleted.",
+    question: "How can a Roll-Up Summary field be used to achieve this requirement? What relationship is required?",
     placeholder: "Enter your answer..."
   },
   {
     id: 6,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Data Binding and Expressions",
-    scenario: "An LWC component should display a welcome message using the logged-in user's name and dynamically display the employee's salary.",
-    question: "How would you use property binding and expressions in the HTML template to display JavaScript variables dynamically?",
+    category: "Validation Rules",
+    scenario: "A company does not allow an Opportunity to be moved to Closed Won unless the Amount field is populated.",
+    question: "How would you implement this requirement using a Validation Rule? When does a Validation Rule execute?",
     placeholder: "Enter your answer..."
   },
   {
     id: 7,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Conditional Rendering",
-    scenario: "You are developing a component that displays a success message when an Account is created and an error message when the creation fails.",
-    question: "How would you implement conditional rendering using lwc:if, lwc:elseif, and lwc:else?",
+    category: "Record Types",
+    scenario: "A company uses different Opportunity processes for New Business and Renewal opportunities. Each process requires different picklist values and page layouts.",
+    question: "How would you use Record Types to support these different business processes? What components can be controlled by Record Types?",
     placeholder: "Enter your answer..."
   },
   {
     id: 8,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Rendering Multiple Records",
-    scenario: "You have a list of five Account records stored in a JavaScript array. You need to display all Account names in the component.",
-    question: "How would you use for:each or iterator to render multiple records? Why is the key attribute required?",
+    category: "Field Dependencies",
+    scenario: "A Case has Country and State fields. When a user selects India as the Country, only Indian states should be available in the State picklist.",
+    question: "How can Field Dependencies be configured to achieve this requirement? Which field acts as the controlling field and which acts as the dependent field?",
     placeholder: "Enter your answer..."
   },
   {
     id: 9,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Lifecycle Hooks",
-    scenario: "Your LWC component needs to perform initialization logic when it is inserted into the DOM. It also needs to execute logic whenever the component is rendered.",
-    question: "Which LWC lifecycle hooks would you use? Explain the difference between constructor(), connectedCallback(), renderedCallback(), and disconnectedCallback().",
+    category: "Record-Triggered Flow",
+    scenario: "Whenever an Account is created, the system should automatically create a follow-up Task assigned to the Account owner.",
+    question: "Which type of Flow would you use? Explain when the Flow should run and how you would configure the record-triggered Flow.",
     placeholder: "Enter your answer..."
   },
   {
     id: 10,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Lightning Data Service",
-    scenario: "You need to create and edit Account records in an LWC component without writing a separate Apex controller.",
-    question: "How would you use Lightning Data Service and its base components such as lightning-record-form, lightning-record-edit-form, and lightning-record-view-form?",
+    category: "Screen Flow",
+    scenario: "A support team wants users to enter customer information through a guided screen and create an Account and Contact from the entered details.",
+    question: "How would you implement this requirement using a Screen Flow? What Flow elements would be required?",
     placeholder: "Enter your answer..."
   },
   {
     id: 11,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "LWC Datatable",
-    scenario: "Your manager wants a component that displays Account records in a table with Name, Industry, Phone, and Rating columns.",
-    question: "How would you implement this using lightning-datatable? Explain how you define columns and pass record data to the datatable.",
+    category: "Scheduled Flow",
+    scenario: "A company wants to automatically identify Accounts that have not had any activity for the last 90 days and create follow-up Tasks for their owners every Monday.",
+    question: "Which type of Flow would you use? Explain how a Scheduled-Triggered Flow can be configured for this requirement.",
     placeholder: "Enter your answer..."
   },
   {
     id: 12,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Custom Datatable",
-    scenario: "A standard lightning-datatable does not meet your requirement to display a custom button and a special status indicator inside a table column.",
-    question: "How would you extend lightning-datatable to create a custom data type and display custom UI elements in a column?",
+    category: "Reports and Dashboards",
+    scenario: "Management wants a dashboard showing total sales by month, Opportunities by Stage, and sales performance by salesperson.",
+    question: "Which report types and dashboard components would you use to build this dashboard? Explain how the reports support the dashboard.",
     placeholder: "Enter your answer..."
   },
   {
     id: 13,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Wire Method",
-    scenario: "You need to retrieve Account records from Apex whenever the component loads. The data should be automatically refreshed when the reactive parameter changes.",
-    question: "How would you use the @wire decorator to call an Apex method? Explain the difference between property-based and function-based wire implementations.",
+    category: "Apex Trigger",
+    scenario: "Whenever an Account's Billing City is updated, all related Contacts should have their Mailing City updated to the new Billing City.",
+    question: "How would you implement this requirement using an Apex Trigger? Which trigger event would you use and how would you ensure the solution is bulkified?",
     placeholder: "Enter your answer..."
   },
   {
     id: 14,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Imperative Apex",
-    scenario: "A user enters an Account name and clicks Search. The component should call Apex only after the button is clicked and display the matching records.",
-    question: "How would you implement this requirement using imperative Apex? Explain how you handle the returned Promise and errors.",
+    category: "Apex Bulkification",
+    scenario: "A trigger receives 200 Account records in a single transaction and needs to update related Contacts for all Accounts.",
+    question: "What Apex best practices should be followed to ensure the trigger works correctly for bulk operations? Where should SOQL queries and DML statements be placed?",
     placeholder: "Enter your answer..."
   },
   {
     id: 15,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Parent to Child Communication",
-    scenario: "You have a parent component that displays a list of Accounts and a child component that displays the selected Account details.",
-    question: "How would you pass the selected Account record from the parent component to the child component using public properties and the @api decorator?",
+    category: "Apex Testing",
+    scenario: "A developer has created an Apex class that calculates the total Opportunity Amount for an Account, but the class currently has no test coverage.",
+    question: "How would you create an Apex test class for this functionality? What test data should be created and what assertions should be included?",
     placeholder: "Enter your answer..."
   },
   {
     id: 16,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Child to Parent Communication",
-    scenario: "A child LWC component contains a form. After the user submits the form, the parent component needs to receive the entered employee details.",
-    question: "How would you send data from the child component to the parent component using CustomEvent and event handling?",
+    category: "Queueable Apex",
+    scenario: "After an Account is created, a long-running operation must process related Contacts asynchronously. The developer also needs the ability to pass complex data to the asynchronous job.",
+    question: "Why would Queueable Apex be suitable for this requirement? How is a Queueable job created, enqueued, and monitored?",
     placeholder: "Enter your answer..."
   },
   {
     id: 17,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Lightning Message Service and Pub/Sub",
-    scenario: "Two independent LWC components are placed in different regions of the same Lightning page. When a user selects an Account in one component, the other component should display the selected Account details.",
-    question: "How would you implement communication between these components using Lightning Message Service? When would a Pub/Sub pattern be considered, and what are its limitations compared with Lightning Message Service?",
+    category: "Batch Apex",
+    scenario: "A company has more than one million Contact records and needs to update a field on Contacts that meet a specific condition.",
+    question: "Why is Batch Apex appropriate for this requirement? Explain the purpose of the start, execute, and finish methods.",
     placeholder: "Enter your answer..."
   },
   {
     id: 18,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "LWC Navigation",
-    scenario: "You have an Account list component. When the user clicks an Account name, the application should navigate to that Account's record page. Another button should navigate to a new Contact creation page.",
-    question: "How would you implement navigation using NavigationMixin? Explain how PageReference is used for record pages and new record pages.",
+    category: "Apex Security — CRUD/FLS",
+    scenario: "An Apex class retrieves Contact records and displays them in an LWC. However, the developer wants to ensure that users cannot access fields they do not have permission to view.",
+    question: "How can Apex enforce object-level and field-level security when querying and returning Contact records? Explain the use of WITH USER_MODE or Security.stripInaccessible().",
     placeholder: "Enter your answer..."
   },
   {
     id: 19,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Packages",
-    scenario: "Your organization has developed a Salesforce application that needs to be distributed to multiple customers. Some customers should be able to customize the application, while others should receive a protected application.",
-    question: "Explain the differences between Managed and Unmanaged Packages. How does AppExchange help distribute Salesforce applications?",
+    category: "LWC — Apex Interaction",
+    scenario: "An LWC needs to display a list of Accounts retrieved from Apex and automatically refresh the data when the user performs an action.",
+    question: "How would you use the @wire decorator to call an Apex method? What conditions are required for an Apex method to be used with @wire, and how can the wired data be refreshed?",
     placeholder: "Enter your answer..."
   },
   {
     id: 20,
     part: "Part 1 — Scenario Questions",
     type: "scenario",
-    category: "Deployment and Change Sets",
-    scenario: "You have completed development in a Salesforce sandbox and need to move Apex classes, LWC components, custom objects, and fields to production.",
-    question: "Explain the different Salesforce deployment approaches. How would you use Outbound and Inbound Change Sets to move components between related Salesforce orgs?",
+    category: "LWC — Parent to Child Communication",
+    scenario: "A parent LWC displays a list of Accounts and needs to pass the selected Account Id to a child LWC for displaying Account details.",
+    question: "How can data be passed from a parent LWC to a child LWC? Explain the use of public properties with @api.",
     placeholder: "Enter your answer..."
   },
 
   // ══════════════════════════════════════════════════════════════
   //  PART 2 — MCQ  (Q21 – Q40)
   // ══════════════════════════════════════════════════════════════
-
-   {
+  {
     id: 21,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "REST Callouts",
-    question: "Which Apex class is used to make an HTTP callout to an external REST API?",
+    category: "LWC Data Flow",
+    scenario: "A parent LWC needs to send an Account Id to a child LWC.",
+    question: "Which mechanism should the child use to expose a property that can be set by the parent?",
     options: [
-      "Http",
-      "HttpRequest",
-      "HttpResponse",
-      "RestRequest"
+      "@api",
+      "@wire",
+      "@track",
+      "@future"
     ],
     answer: 0
   },
@@ -214,13 +214,14 @@ const QUESTIONS = [
     id: 22,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Named Credentials",
-    question: "What is the primary purpose of Named Credentials in Salesforce?",
+    category: "Apex Triggers",
+    scenario: "A developer needs to automatically populate a field on an Account before the record is saved.",
+    question: "Which trigger event is most appropriate for this requirement?",
     options: [
-      "To create custom objects",
-      "To store endpoint and authentication configuration securely",
-      "To create Apex triggers",
-      "To store LWC JavaScript files"
+      "After Insert",
+      "Before Insert",
+      "After Delete",
+      "After Undelete"
     ],
     answer: 1
   },
@@ -228,27 +229,29 @@ const QUESTIONS = [
     id: 23,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "OAuth 2.0 and Connected App",
-    question: "Which Salesforce feature is commonly used to configure OAuth settings for an external application accessing Salesforce?",
+    category: "Apex Triggers",
+    scenario: "A trigger needs to create a related Case after an Account is successfully inserted.",
+    question: "Which trigger event should be used?",
     options: [
-      "Connected App",
-      "Validation Rule",
-      "Record Type",
-      "Page Layout"
+      "Before Insert",
+      "Before Update",
+      "After Insert",
+      "Before Delete"
     ],
-    answer: 0
+    answer: 2
   },
   {
     id: 24,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Apex Web Services",
-    question: "Which annotation is used to expose an Apex class as a REST web service?",
+    category: "Trigger Bulkification",
+    scenario: "A trigger processes 200 Account records in a single transaction.",
+    question: "Which approach follows Apex bulkification best practices?",
     options: [
-      "@AuraEnabled",
-      "@InvocableMethod",
-      "@RestResource",
-      "@RemoteAction"
+      "Perform SOQL inside the loop",
+      "Perform DML inside the loop",
+      "Use collections and perform SOQL/DML outside loops",
+      "Process only the first record"
     ],
     answer: 2
   },
@@ -256,27 +259,29 @@ const QUESTIONS = [
     id: 25,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "LWC Fundamentals",
-    question: "Which command is commonly used to create a new LWC component using Salesforce CLI?",
+    category: "Governor Limits",
+    scenario: "An Apex transaction processes a large number of records and executes SOQL queries repeatedly inside a loop.",
+    question: "What problem is most likely to occur?",
     options: [
-      "sf apex create class",
-      "sf lightning generate component",
-      "sf generate component",
-      "sf project generate component"
+      "Maximum CPU heap is automatically increased",
+      "SOQL governor limit may be exceeded",
+      "The records are automatically deleted",
+      "Salesforce disables the trigger"
     ],
-    answer: 3
+    answer: 1
   },
   {
     id: 26,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "JavaScript Basics",
-    question: "Which keyword is used to declare a block-scoped variable whose value can be reassigned?",
+    category: "Apex Testing",
+    scenario: "A developer wants to verify that an Apex method correctly updates an Account.",
+    question: "Which method should be used to verify the expected result in a test class?",
     options: [
-      "const",
-      "let",
-      "static",
-      "final"
+      "System.debug()",
+      "System.assertEquals()",
+      "Database.executeBatch()",
+      "Test.startTest() only"
     ],
     answer: 1
   },
@@ -284,27 +289,29 @@ const QUESTIONS = [
     id: 27,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Data Binding",
-    question: "How do you display a JavaScript property named employeeName in an LWC HTML template?",
+    category: "Test Data",
+    scenario: "A test class needs Account records to validate an Apex method.",
+    question: "What is the recommended approach for creating test data?",
     options: [
-      "{employeeName}",
-      "{{employeeName}}",
-      "$employeeName",
-      "@employeeName"
+      "Use existing production records",
+      "Create test data within the test context",
+      "Query records from production",
+      "Use records from another user's account"
     ],
-    answer: 0
+    answer: 1
   },
   {
     id: 28,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Conditional Rendering",
-    question: "Which directive is used to conditionally render an element in LWC?",
+    category: "Test.startTest and Test.stopTest",
+    scenario: "A test class needs to test a Queueable Apex job and verify its results.",
+    question: "Why are Test.startTest() and Test.stopTest() commonly used?",
     options: [
-      "for:each",
-      "lwc:if",
-      "key",
-      "onclick"
+      "They disable all governor limits",
+      "They isolate the test execution context and cause asynchronous jobs to execute at Test.stopTest()",
+      "They delete test records",
+      "They bypass validation rules"
     ],
     answer: 1
   },
@@ -312,27 +319,29 @@ const QUESTIONS = [
     id: 29,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Rendering Multiple Records",
-    question: "Which attribute is required when rendering a list using for:each in LWC?",
+    category: "Test Data Factory",
+    scenario: "A development team has many test classes that repeatedly create similar Account, Contact, and Opportunity records.",
+    question: "What is the main purpose of a Test Data Factory?",
     options: [
-      "value",
-      "name",
-      "key",
-      "id"
+      "To create production data automatically",
+      "To centralize reusable test data creation logic",
+      "To bypass Apex security",
+      "To increase the SOQL governor limit"
     ],
-    answer: 2
+    answer: 1
   },
   {
     id: 30,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Lifecycle Hooks",
-    question: "Which lifecycle hook is called when an LWC component is inserted into the DOM?",
+    category: "Apex",
+    scenario: "A developer needs to perform an HTTP callout asynchronously after a record operation.",
+    question: "Which asynchronous Apex feature can be used for this requirement?",
     options: [
-      "connectedCallback()",
-      "renderedCallback()",
-      "disconnectedCallback()",
-      "constructor()"
+      "Future method with callout=true",
+      "Static variable",
+      "Formula field",
+      "Trigger.new"
     ],
     answer: 0
   },
@@ -340,55 +349,59 @@ const QUESTIONS = [
     id: 31,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Lightning Data Service",
-    question: "Which base component can be used to create and edit a Salesforce record without writing Apex?",
+    category: "Apex",
+    scenario: "An asynchronous process needs to accept a complex Apex object as input and perform processing in the background.",
+    question: "Which asynchronous Apex option is generally more suitable?",
     options: [
-      "lightning-datatable",
-      "lightning-record-edit-form",
-      "lightning-card",
-      "lightning-layout"
+      "Queueable Apex",
+      "Validation Rule",
+      "Formula Field",
+      "Workflow Rule"
     ],
-    answer: 1
+    answer: 0
   },
   {
     id: 32,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "LWC Datatable",
-    question: "Which property is used to define the columns in lightning-datatable?",
+    category: "Async Apex",
+    scenario: "A company needs to process several hundred thousand records in manageable groups.",
+    question: "Which Apex feature is best suited for this requirement?",
     options: [
-      "records",
-      "rows",
-      "columns",
-      "fields"
+      "Future Apex",
+      "Batch Apex",
+      "Trigger.new",
+      "Aura Controller"
     ],
-    answer: 2
+    answer: 1
   },
   {
     id: 33,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Wire Method",
-    question: "Which decorator is used to retrieve data from an Apex method reactively in LWC?",
+    category: "Async Apex",
+    scenario: "A company wants an Apex process to run automatically every day at 2 AM.",
+    question: "Which Apex feature should be used?",
     options: [
-      "@api",
-      "@track",
-      "@wire",
-      "@AuraEnabled"
+      "Queueable Apex",
+      "Schedulable Apex",
+      "Future Apex",
+      "Batch Apex only"
     ],
-    answer: 2
+    answer: 1
   },
   {
     id: 34,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Imperative Apex",
-    question: "Which JavaScript concept is used to handle the result of an imperative Apex call?",
+    category: "Integration",
+    scenario: "An Apex class needs to retrieve customer information from an external REST API.",
+    question: "Which classes are primarily used to perform the HTTP callout?",
     options: [
-      "Promise",
-      "Trigger",
-      "SOQL",
-      "Annotation"
+      "HttpRequest and HttpResponse",
+      "Database and Schema",
+      "Test and System",
+      "AuraEnabled and Wire"
     ],
     answer: 0
   },
@@ -396,27 +409,29 @@ const QUESTIONS = [
     id: 35,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Parent to Child Communication",
-    question: "Which decorator is used to expose a public property or method from a child LWC component?",
+    category: "Integration",
+    scenario: "An organization needs to call an external API without hardcoding the endpoint authentication details in Apex.",
+    question: "Which Salesforce feature is designed to simplify endpoint and authentication management?",
     options: [
-      "@wire",
-      "@api",
-      "@track",
-      "@AuraEnabled"
+      "Named Credentials",
+      "Custom Labels",
+      "Record Types",
+      "Page Layouts"
     ],
-    answer: 1
+    answer: 0
   },
   {
     id: 36,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Child to Parent Communication",
-    question: "Which mechanism is commonly used to send data from a child component to its parent?",
+    category: "Apex",
+    scenario: "An Apex class should respect the current user's object and field permissions while querying records.",
+    question: "Which approach can help enforce user-mode security during SOQL execution?",
     options: [
-      "CustomEvent",
-      "NavigationMixin",
-      "SOQL",
-      "Named Credential"
+      "WITH USER_MODE",
+      "without sharing",
+      "System.debug()",
+      "Test.isRunningTest()"
     ],
     answer: 0
   },
@@ -424,27 +439,29 @@ const QUESTIONS = [
     id: 37,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Lightning Message Service",
-    question: "Which module is used to publish and subscribe to messages using Lightning Message Service?",
+    category: "Apex",
+    scenario: "An Apex application retrieves records but should remove fields that the current user does not have access to.",
+    question: "Which method can be used to sanitize inaccessible fields?",
     options: [
-      "lightning/navigation",
-      "lightning/messageService",
-      "lightning/platformShowToastEvent",
-      "lightning/uiRecordApi"
+      "Security.stripInaccessible()",
+      "Database.query()",
+      "System.assert()",
+      "Schema.getGlobalDescribe()"
     ],
-    answer: 1
+    answer: 0
   },
   {
     id: 38,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "LWC Navigation",
-    question: "Which mixin is used for navigation in LWC?",
+    category: "Apex",
+    scenario: "A developer wants an Apex class to enforce the sharing rules of the user who invokes the class.",
+    question: "Which sharing declaration should be used?",
     options: [
-      "LightningElementMixin",
-      "NavigationMixin",
-      "RecordMixin",
-      "PageReferenceMixin"
+      "without sharing",
+      "with sharing",
+      "global sharing",
+      "private sharing"
     ],
     answer: 1
   },
@@ -452,29 +469,31 @@ const QUESTIONS = [
     id: 39,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Packages",
-    question: "Which package type protects the intellectual property of its components and generally restricts subscriber modifications?",
+    category: "LWC",
+    scenario: "An LWC needs to call an Apex method reactively whenever a parameter changes.",
+    question: "Which approach is appropriate?",
     options: [
-      "Unmanaged Package",
-      "Managed Package",
-      "Change Set",
-      "Sandbox Package"
+      "Use @wire with an Apex method",
+      "Use only connectedCallback()",
+      "Use only renderedCallback()",
+      "Use a Validation Rule"
     ],
-    answer: 1
+    answer: 0
   },
   {
     id: 40,
     part: "Part 2 — Multiple Choice Questions",
     type: "mcq",
-    category: "Deployment and Change Sets",
-    question: "Which Change Set is used to send components from a sandbox to its related production org?",
+    category: "LWC",
+    scenario: "An LWC needs to create, retrieve, update, and delete Salesforce records without writing custom Apex for standard record operations.",
+    question: "Which Salesforce feature is designed for this requirement?",
     options: [
-      "Inbound Change Set",
-      "Outbound Change Set",
-      "Deployment Change Set",
-      "Apex Change Set"
+      "Lightning Data Service",
+      "Batch Apex",
+      "SOSL",
+      "Approval Process"
     ],
-    answer: 1
+    answer: 0
   },
 
   // ══════════════════════════════════════════════════════════════
@@ -482,64 +501,64 @@ const QUESTIONS = [
   // ══════════════════════════════════════════════════════════════
 
   {
-  id: 41,
-  part: "Part 3 — Live Coding",
-  type: "coding",
-  category: "Apex Trigger",
-  language: "Apex",
-  file: "AccountTrigger.trigger",
-  scenario: "Whenever a new Account is created, the Account Name should automatically be converted to uppercase before the record is saved.",
-  question: "Write a before insert trigger on Account to convert every Account Name to uppercase. Handle multiple records using Trigger.new.",
-  placeholder: "",
-  hint: ""
-},
+    id: 41,
+    part: "Part 3 — Live Coding",
+    type: "coding",
+    category: "Trigger — Duplicate Prevention",
+    language: "Apex",
+    file: "ContactDuplicateTrigger.cls",
+    scenario: "The company should not allow duplicate Contacts with the same Email and Phone number.",
+    question: "Write a bulkified before insert and before update Apex trigger named ContactDuplicateTrigger that prevents duplicate Contacts based on Email and Phone.",
+    placeholder: "",
+    hint: ""
+  },
   {
-  id: 42,
-  part: "Part 3 — Live Coding",
-  type: "coding",
-  category: "Apex Trigger",
-  language: "Apex",
-  file: "AccountTrigger.trigger",
-  scenario: "Whenever a new Account is created, automatically create one related Contact with the Account Name as the Contact's LastName.",
-  question: "Write an after insert trigger on Account to create a related Contact for every newly inserted Account. Make sure the trigger is bulkified and performs only one DML operation outside the loop.",
-  placeholder: "",
-  hint: ""
-},
+    id: 42,
+    part: "Part 3 — Live Coding",
+    type: "coding",
+    category: "Trigger — Stage History",
+    language: "Apex",
+    file: "OpportunityHistoryTrigger.cls",
+    scenario: "Whenever an Opportunity Stage changes, the previous Stage and new Stage must be stored in OpportunityHistory__c.",
+    question: "Write a bulkified after update Apex trigger named OpportunityHistoryTrigger that creates a history record containing the Opportunity Id, previous Stage, and new Stage.",
+    placeholder: "",
+    hint: ""
+  },
   {
-  id: 43,
-  part: "Part 3 — Live Coding",
-  type: "coding",
-  category: "Future Method",
-  language: "Apex",
-  file: "AccountFutureHandler.cls",
-  scenario: "When an Account is created, you need to update its Description field with the text 'Account Created Successfully' using asynchronous Apex.",
-  question: "Write an Apex class containing a future method that accepts a List of Account record IDs and updates their Description field. Explain how you would invoke this method.",
-  placeholder: "",
-  hint: ""
-},
+    id: 43,
+    part: "Part 3 — Live Coding",
+    type: "coding",
+    category: "Queueable Apex — Chaining",
+    language: "Apex",
+    file: "OpportunityQueueable.cls",
+    scenario: "A Queueable job must process Opportunities and then start another Queueable job to process their related Contacts.",
+    question: "Write a Queueable Apex class named OpportunityQueueable that demonstrates Queueable chaining.",
+    placeholder: "",
+    hint: ""
+  },
   {
-  id: 44,
-  part: "Part 3 — Live Coding",
-  type: "coding",
-  category: "Queueable Apex",
-  language: "Apex",
-  file: "AccountQueueable.cls",
-  scenario: "Your requirement is to update the Rating field of an Account to 'Hot' using Queueable Apex whenever the job is executed.",
-  question: "Write a Queueable Apex class that accepts an Account record ID, retrieves the Account, updates its Rating to 'Hot', and performs the update. Explain how to execute the Queueable job.",
-  placeholder: "",
-  hint: ""
-},
+    id: 44,
+    part: "Part 3 — Live Coding",
+    type: "coding",
+    category: "LWC — Imperative Apex",
+    language: "LWC",
+    file: "accountSearch.js",
+    scenario: "A user enters an Account Name and clicks Search. The component should retrieve matching Accounts only when the button is clicked.",
+    question: "Create an LWC named accountSearch that uses an imperative Apex method to search Accounts by Name and display the results.",
+    placeholder: "",
+    hint: ""
+  },
   {
-  id: 45,
-  part: "Part 3 — Live Coding",
-  type: "coding",
-  category: "Scheduled Apex",
-  language: "Apex",
-  file: "AccountScheduledJob.cls",
-  scenario: "Your organization wants to automatically update all Account records every day at midnight. The Account Description should be updated to 'Daily Scheduled Update'.",
-  question: "Write a Schedulable Apex class that retrieves all Accounts and updates their Description field. Explain how to schedule the class using System.schedule().",
-  placeholder: "",
-  hint: ""
-}
+    id: 45,
+    part: "Part 3 — Live Coding",
+    type: "coding",
+    category: "LWC — Child to Parent",
+    language: "LWC",
+    file: "accountSelector.js",
+    scenario: "A child LWC displays Accounts. When the user selects an Account, the selected Account Id must be sent to the parent component.",
+    question: "Create parent and child LWCs demonstrating child-to-parent communication using CustomEvent to send the selected Account Id.",
+    placeholder: "",
+    hint: ""
+  }
 
 ];
