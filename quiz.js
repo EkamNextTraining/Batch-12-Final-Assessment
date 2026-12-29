@@ -4,7 +4,7 @@
 //  Paste your Google Apps Script Web App URL below
 // =====================================================================
 
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzqT_yaMqSTqopUseOmAvUZ3Kl6wFIFrhS6MxQ8XqBtZeGElyCwgcOsmMMPWYGFmeBv/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxHmY3H5DO9Up1dncB_lHRW9dl3Ld9cJTrfSVl2wOaUBVytjWD55BBOns2sGgbaTzS3PA/exec";
 
 // ── Config ─────────────────────────────────────────────────────────
 const TOTAL_Q        = 45;
